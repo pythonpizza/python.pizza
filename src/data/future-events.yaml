@@ -1,5 +1,5 @@
-- city: Istanbul
-  date: '2026-11-14'
-  where: 'StartGate @ Istanbul, Turkey'
-  site: https://istanbul.python.pizza/
-  image: istanbul-2026.jpg
+- city: Hamburg
+  date: '2027-02-27'
+  where: 'KLU @ Großer Grasbrook 17, 20457 Hamburg, Germany'
+  site: https://hamburg.python.pizza/
+  image: hamburg-2019.jpg
