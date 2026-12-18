@@ -64,3 +64,9 @@
   where: 'PJAIT building A, Koszykowa 86, Warsaw, Poland'
   site: https://warsaw.python.pizza/
   image: warsaw-2026.png
+
+- city: Istanbul
+  date: '2026-11-14'
+  where: 'StartGate @ Istanbul, Turkey'
+  site: https://istanbul.python.pizza/
+  image: istanbul-2026.jpg
